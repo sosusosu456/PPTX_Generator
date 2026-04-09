@@ -1,0 +1,514 @@
+{
+  "file": "data\\input_pptx\\【公開用】PM_進捗報告資料_20211031_01.pptx",
+  "summary": {
+    "total_slides": 22,
+    "role_distribution": {
+      "不明": 22
+    },
+    "text_char_count": {
+      "mean": 275.9,
+      "median": 62.0,
+      "max": 1742,
+      "min": 21
+    },
+    "image_count_per_slide": {
+      "mean": 0.68,
+      "total": 15,
+      "slides_with_image": 11
+    },
+    "top_fonts": [],
+    "top_font_sizes_pt": [],
+    "slides_with_chart": 0,
+    "slides_with_table": 6
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "title": "",
+      "text_char_count": 100,
+      "bullet_count": 0,
+      "bullet_max_depth": 0,
+      "has_table_text": false,
+      "heading_levels": [],
+      "layout_name": "Blank",
+      "image_count": 1,
+      "has_chart": false,
+      "has_table_layout": false,
+      "shape_count": 9,
+      "placeholders": [
+        {
+          "type": "スライド番号",
+          "top_ratio": 0.963,
+          "left_ratio": 0.882,
+          "width_ratio": 0.117,
+          "height_ratio": 0.035,
+          "text_length": 1,
+          "font_sizes": []
+        }
+      ],
+      "images": [
+        {
+          "name": "図 3",
+          "left_ratio": 0.0,
+          "top_ratio": 0.0,
+          "width_ratio": 1.0,
+          "height_ratio": 0.963
+        }
+      ]
+    },
+    {
+      "slide_number": 2,
+      "title": "",
+      "text_char_count": 258,
+      "bullet_count": 0,
+      "bullet_max_depth": 0,
+      "has_table_text": false,
+      "heading_levels": [],
+      "layout_name": "Title Slide",
+      "image_count": 1,
+      "has_chart": false,
+      "has_table_layout": false,
+      "shape_count": 2,
+      "placeholders": [],
+      "images": [
+        {
+          "name": "図 7",
+          "left_ratio": 0.053,
+          "top_ratio": 0.295,
+          "width_ratio": 0.787,
+          "height_ratio": 0.666
+        }
+      ]
+    },
+    {
+      "slide_number": 3,
+      "title": "",
+      "text_char_count": 368,
+      "bullet_count": 0,
+      "bullet_max_depth": 0,
+      "has_table_text": false,
+      "heading_levels": [],
+      "layout_name": "タイトル スライド",
+      "image_count": 0,
+      "has_chart": false,
+      "has_table_layout": false,
+      "shape_count": 3,
+      "placeholders": [],
+      "images": []
+    },
+    {
+      "slide_number": 4,
+      "title": "",
+      "text_char_count": 25,
+      "bullet_count": 0,
+      "bullet_max_depth": 0,
+      "has_table_text": false,
+      "heading_levels": [],
+      "layout_name": "タイトルとコンテンツ",
+      "image_count": 1,
+      "has_chart": false,
+      "has_table_layout": false,
+      "shape_count": 2,
+      "placeholders": [],
+      "images": [
+        {
+          "name": "図 2",
+          "left_ratio": 0.0,
+          "top_ratio": 0.051,
+          "width_ratio": 1.0,
+          "height_ratio": 0.889
+        }
+      ]
+    },
+    {
+      "slide_number": 5,
+      "title": "",
+      "text_char_count": 310,
+      "bullet_count": 1,
+      "bullet_max_depth": 1,
+      "has_table_text": true,
+      "heading_levels": [],
+      "layout_name": "タイトル スライド",
+      "image_count": 0,
+      "has_chart": false,
+      "has_table_layout": true,
+      "shape_count": 4,
+      "placeholders": [],
+      "images": []
+    },
+    {
+      "slide_number": 6,
+      "title": "",
+      "text_char_count": 29,
+      "bullet_count": 0,
+      "bullet_max_depth": 0,
+      "has_table_text": false,
+      "heading_levels": [],
+      "layout_name": "タイトルとコンテンツ",
+      "image_count": 1,
+      "has_chart": false,
+      "has_table_layout": false,
+      "shape_count": 2,
+      "placeholders": [],
+      "images": [
+        {
+          "name": "図 4",
+          "left_ratio": 0.0,
+          "top_ratio": 0.049,
+          "width_ratio": 1.0,
+          "height_ratio": 0.885
+        }
+      ]
+    },
+    {
+      "slide_number": 7,
+      "title": "",
+      "text_char_count": 21,
+      "bullet_count": 1,
+      "bullet_max_depth": 1,
+      "has_table_text": false,
+      "heading_levels": [],
+      "layout_name": "タイトル スライド",
+      "image_count": 0,
+      "has_chart": false,
+      "has_table_layout": false,
+      "shape_count": 3,
+      "placeholders": [],
+      "images": []
+    },
+    {
+      "slide_number": 8,
+      "title": "",
+      "text_char_count": 1742,
+      "bullet_count": 0,
+      "bullet_max_depth": 0,
+      "has_table_text": true,
+      "heading_levels": [],
+      "layout_name": "タイトル スライド",
+      "image_count": 0,
+      "has_chart": false,
+      "has_table_layout": true,
+      "shape_count": 44,
+      "placeholders": [],
+      "images": []
+    },
+    {
+      "slide_number": 9,
+      "title": "",
+      "text_char_count": 1054,
+      "bullet_count": 0,
+      "bullet_max_depth": 0,
+      "has_table_text": true,
+      "heading_levels": [],
+      "layout_name": "タイトル スライド",
+      "image_count": 4,
+      "has_chart": false,
+      "has_table_layout": true,
+      "shape_count": 17,
+      "placeholders": [],
+      "images": [
+        {
+          "name": "図 128",
+          "left_ratio": 0.774,
+          "top_ratio": 0.055,
+          "width_ratio": 0.029,
+          "height_ratio": 0.04
+        },
+        {
+          "name": "図 129",
+          "left_ratio": 0.82,
+          "top_ratio": 0.055,
+          "width_ratio": 0.029,
+          "height_ratio": 0.041
+        },
+        {
+          "name": "図 130",
+          "left_ratio": 0.872,
+          "top_ratio": 0.054,
+          "width_ratio": 0.029,
+          "height_ratio": 0.04
+        },
+        {
+          "name": "Picture 2",
+          "left_ratio": 0.931,
+          "top_ratio": 0.061,
+          "width_ratio": 0.025,
+          "height_ratio": 0.033
+        }
+      ]
+    },
+    {
+      "slide_number": 10,
+      "title": "",
+      "text_char_count": 817,
+      "bullet_count": 0,
+      "bullet_max_depth": 0,
+      "has_table_text": true,
+      "heading_levels": [],
+      "layout_name": "タイトル スライド",
+      "image_count": 0,
+      "has_chart": false,
+      "has_table_layout": true,
+      "shape_count": 5,
+      "placeholders": [],
+      "images": []
+    },
+    {
+      "slide_number": 11,
+      "title": "",
+      "text_char_count": 63,
+      "bullet_count": 0,
+      "bullet_max_depth": 0,
+      "has_table_text": false,
+      "heading_levels": [],
+      "layout_name": "タイトル スライド",
+      "image_count": 0,
+      "has_chart": false,
+      "has_table_layout": false,
+      "shape_count": 7,
+      "placeholders": [],
+      "images": []
+    },
+    {
+      "slide_number": 12,
+      "title": "",
+      "text_char_count": 53,
+      "bullet_count": 0,
+      "bullet_max_depth": 0,
+      "has_table_text": false,
+      "heading_levels": [],
+      "layout_name": "タイトルとコンテンツ",
+      "image_count": 2,
+      "has_chart": false,
+      "has_table_layout": false,
+      "shape_count": 4,
+      "placeholders": [],
+      "images": [
+        {
+          "name": "図 4",
+          "left_ratio": 0.0,
+          "top_ratio": 0.049,
+          "width_ratio": 1.0,
+          "height_ratio": 0.885
+        },
+        {
+          "name": "図 2",
+          "left_ratio": 0.0,
+          "top_ratio": 0.056,
+          "width_ratio": 1.0,
+          "height_ratio": 0.889
+        }
+      ]
+    },
+    {
+      "slide_number": 13,
+      "title": "",
+      "text_char_count": 37,
+      "bullet_count": 0,
+      "bullet_max_depth": 0,
+      "has_table_text": false,
+      "heading_levels": [],
+      "layout_name": "タイトル スライド",
+      "image_count": 0,
+      "has_chart": false,
+      "has_table_layout": false,
+      "shape_count": 4,
+      "placeholders": [],
+      "images": []
+    },
+    {
+      "slide_number": 14,
+      "title": "",
+      "text_char_count": 456,
+      "bullet_count": 0,
+      "bullet_max_depth": 0,
+      "has_table_text": true,
+      "heading_levels": [],
+      "layout_name": "タイトル スライド",
+      "image_count": 0,
+      "has_chart": false,
+      "has_table_layout": true,
+      "shape_count": 5,
+      "placeholders": [],
+      "images": []
+    },
+    {
+      "slide_number": 15,
+      "title": "",
+      "text_char_count": 30,
+      "bullet_count": 0,
+      "bullet_max_depth": 0,
+      "has_table_text": false,
+      "heading_levels": [],
+      "layout_name": "タイトルとコンテンツ",
+      "image_count": 1,
+      "has_chart": false,
+      "has_table_layout": false,
+      "shape_count": 2,
+      "placeholders": [],
+      "images": [
+        {
+          "name": "図 4",
+          "left_ratio": 0.0,
+          "top_ratio": 0.049,
+          "width_ratio": 1.0,
+          "height_ratio": 0.885
+        }
+      ]
+    },
+    {
+      "slide_number": 16,
+      "title": "",
+      "text_char_count": 133,
+      "bullet_count": 0,
+      "bullet_max_depth": 0,
+      "has_table_text": false,
+      "heading_levels": [],
+      "layout_name": "タイトル スライド",
+      "image_count": 0,
+      "has_chart": false,
+      "has_table_layout": false,
+      "shape_count": 5,
+      "placeholders": [],
+      "images": []
+    },
+    {
+      "slide_number": 17,
+      "title": "",
+      "text_char_count": 32,
+      "bullet_count": 0,
+      "bullet_max_depth": 0,
+      "has_table_text": false,
+      "heading_levels": [],
+      "layout_name": "タイトル スライド",
+      "image_count": 0,
+      "has_chart": false,
+      "has_table_layout": false,
+      "shape_count": 5,
+      "placeholders": [],
+      "images": []
+    },
+    {
+      "slide_number": 18,
+      "title": "",
+      "text_char_count": 33,
+      "bullet_count": 0,
+      "bullet_max_depth": 0,
+      "has_table_text": false,
+      "heading_levels": [],
+      "layout_name": "タイトルとコンテンツ",
+      "image_count": 1,
+      "has_chart": false,
+      "has_table_layout": false,
+      "shape_count": 2,
+      "placeholders": [],
+      "images": [
+        {
+          "name": "図 5",
+          "left_ratio": 0.0,
+          "top_ratio": 0.051,
+          "width_ratio": 1.0,
+          "height_ratio": 0.889
+        }
+      ]
+    },
+    {
+      "slide_number": 19,
+      "title": "",
+      "text_char_count": 394,
+      "bullet_count": 0,
+      "bullet_max_depth": 0,
+      "has_table_text": true,
+      "heading_levels": [],
+      "layout_name": "タイトル スライド",
+      "image_count": 1,
+      "has_chart": false,
+      "has_table_layout": true,
+      "shape_count": 7,
+      "placeholders": [],
+      "images": [
+        {
+          "name": "Picture 2",
+          "left_ratio": 0.214,
+          "top_ratio": 0.571,
+          "width_ratio": 0.55,
+          "height_ratio": 0.353
+        }
+      ]
+    },
+    {
+      "slide_number": 20,
+      "title": "",
+      "text_char_count": 25,
+      "bullet_count": 0,
+      "bullet_max_depth": 0,
+      "has_table_text": false,
+      "heading_levels": [],
+      "layout_name": "タイトルとコンテンツ",
+      "image_count": 1,
+      "has_chart": false,
+      "has_table_layout": false,
+      "shape_count": 2,
+      "placeholders": [],
+      "images": [
+        {
+          "name": "図 5",
+          "left_ratio": 0.0,
+          "top_ratio": 0.051,
+          "width_ratio": 1.0,
+          "height_ratio": 0.889
+        }
+      ]
+    },
+    {
+      "slide_number": 21,
+      "title": "",
+      "text_char_count": 28,
+      "bullet_count": 0,
+      "bullet_max_depth": 0,
+      "has_table_text": false,
+      "heading_levels": [],
+      "layout_name": "タイトル スライド",
+      "image_count": 0,
+      "has_chart": false,
+      "has_table_layout": false,
+      "shape_count": 3,
+      "placeholders": [],
+      "images": []
+    },
+    {
+      "slide_number": 22,
+      "title": "",
+      "text_char_count": 61,
+      "bullet_count": 0,
+      "bullet_max_depth": 0,
+      "has_table_text": false,
+      "heading_levels": [],
+      "layout_name": "白紙",
+      "image_count": 1,
+      "has_chart": false,
+      "has_table_layout": false,
+      "shape_count": 8,
+      "placeholders": [
+        {
+          "type": "スライド番号",
+          "top_ratio": 0.963,
+          "left_ratio": 0.882,
+          "width_ratio": 0.117,
+          "height_ratio": 0.035,
+          "text_length": 2,
+          "font_sizes": []
+        }
+      ],
+      "images": [
+        {
+          "name": "図 3",
+          "left_ratio": 0.0,
+          "top_ratio": 0.0,
+          "width_ratio": 1.0,
+          "height_ratio": 0.963
+        }
+      ]
+    }
+  ]
+}

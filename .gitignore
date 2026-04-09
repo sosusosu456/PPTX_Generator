@@ -1,0 +1,14 @@
+# 仮想環境
+venv/
+
+# 環境変数ファイル（実際のAPIキーなどが入る場合）
+.env
+
+# OS固有ファイル
+.DS_Store
+Thumbs.db
+
+# Pythonキャッシュ
+__pycache__/
+*.pyc
+*.pyo

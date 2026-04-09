@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(venv/Scripts/python -c ':*)",
+      "Bash(venv/Scripts/python pipeline/main.py --workspace data/workspace_test collect --input data/input_pptx/)",
+      "Bash(venv/Scripts/python pipeline/main.py --workspace data/workspace_test generate)"
+    ]
+  }
+}

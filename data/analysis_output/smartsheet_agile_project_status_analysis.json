@@ -1,0 +1,142 @@
+{
+  "file": "data\\input_pptx\\smartsheet_agile_project_status.pptx",
+  "summary": {
+    "total_slides": 5,
+    "role_distribution": {
+      "不明": 5
+    },
+    "text_char_count": {
+      "mean": 859,
+      "median": 543,
+      "max": 1642,
+      "min": 101
+    },
+    "image_count_per_slide": {
+      "mean": 0.8,
+      "total": 4,
+      "slides_with_image": 2
+    },
+    "top_fonts": [],
+    "top_font_sizes_pt": [],
+    "slides_with_chart": 0,
+    "slides_with_table": 5
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "title": "Notes:",
+      "text_char_count": 424,
+      "bullet_count": 0,
+      "bullet_max_depth": 0,
+      "has_table_text": true,
+      "heading_levels": [
+        3
+      ],
+      "layout_name": "Титульный слайд",
+      "image_count": 3,
+      "has_chart": false,
+      "has_table_layout": true,
+      "shape_count": 8,
+      "placeholders": [],
+      "images": [
+        {
+          "name": "Picture 4",
+          "left_ratio": 0.0,
+          "top_ratio": 0.0,
+          "width_ratio": 1.0,
+          "height_ratio": 1.0
+        },
+        {
+          "name": "Picture 5",
+          "left_ratio": 0.626,
+          "top_ratio": 0.046,
+          "width_ratio": 0.341,
+          "height_ratio": 0.084
+        },
+        {
+          "name": "Picture 6",
+          "left_ratio": 0.556,
+          "top_ratio": 0.487,
+          "width_ratio": 0.403,
+          "height_ratio": 0.328
+        }
+      ]
+    },
+    {
+      "slide_number": 2,
+      "title": "",
+      "text_char_count": 1642,
+      "bullet_count": 0,
+      "bullet_max_depth": 0,
+      "has_table_text": true,
+      "heading_levels": [],
+      "layout_name": "Пустой слайд",
+      "image_count": 0,
+      "has_chart": false,
+      "has_table_layout": true,
+      "shape_count": 26,
+      "placeholders": [],
+      "images": []
+    },
+    {
+      "slide_number": 3,
+      "title": "",
+      "text_char_count": 1585,
+      "bullet_count": 0,
+      "bullet_max_depth": 0,
+      "has_table_text": true,
+      "heading_levels": [],
+      "layout_name": "Пустой слайд",
+      "image_count": 0,
+      "has_chart": false,
+      "has_table_layout": true,
+      "shape_count": 23,
+      "placeholders": [],
+      "images": []
+    },
+    {
+      "slide_number": 4,
+      "title": "Notes:",
+      "text_char_count": 101,
+      "bullet_count": 0,
+      "bullet_max_depth": 0,
+      "has_table_text": true,
+      "heading_levels": [
+        3
+      ],
+      "layout_name": "Титульный слайд",
+      "image_count": 1,
+      "has_chart": false,
+      "has_table_layout": true,
+      "shape_count": 6,
+      "placeholders": [],
+      "images": [
+        {
+          "name": "Picture 2",
+          "left_ratio": 0.0,
+          "top_ratio": 0.0,
+          "width_ratio": 1.0,
+          "height_ratio": 1.0
+        }
+      ]
+    },
+    {
+      "slide_number": 5,
+      "title": "Notes:",
+      "text_char_count": 543,
+      "bullet_count": 0,
+      "bullet_max_depth": 0,
+      "has_table_text": true,
+      "heading_levels": [
+        3
+      ],
+      "layout_name": "Заголовок и объект",
+      "image_count": 0,
+      "has_chart": false,
+      "has_table_layout": true,
+      "shape_count": 1,
+      "placeholders": [],
+      "images": []
+    }
+  ]
+}

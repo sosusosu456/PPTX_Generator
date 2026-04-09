@@ -1,0 +1,5 @@
+markitdown[all]
+python-pptx
+openai>=1.0.0
+pillow
+python-dotenv
